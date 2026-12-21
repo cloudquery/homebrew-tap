@@ -5,12 +5,12 @@
 class Cloudquery < Formula
   desc "Easily monitor and ask questions about your infrastructure."
   homepage "https://cloudquery.io"
-  version "6.52.0"
+  version "6.52.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/cloudquery/cloudquery/releases/download/cli-v6.52.0/cloudquery_darwin_amd64.zip"
-      sha256 "64e65a549a0c0b6c91f53dc50fbff6f0cc3d7b4c412c5a2b182e597e5f279993"
+      url "https://github.com/cloudquery/cloudquery/releases/download/cli-v6.52.1/cloudquery_darwin_amd64.zip"
+      sha256 "81d58b69512e8683af7629e8d9e4423cdf14e13e68e2c8e2f0ca48c3b423ef62"
 
       define_method(:install) do
         bin.install "cloudquery"
@@ -23,8 +23,8 @@ class Cloudquery < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/cloudquery/cloudquery/releases/download/cli-v6.52.0/cloudquery_darwin_arm64.zip"
-      sha256 "8eac3fa3334c918138beeaba3ef0120aa365cb4f019de3e7970d5fae751c5f7f"
+      url "https://github.com/cloudquery/cloudquery/releases/download/cli-v6.52.1/cloudquery_darwin_arm64.zip"
+      sha256 "bc4826484d50f357effe35ccf88bea5f7507254156658ffea3a3163e4995ded5"
 
       define_method(:install) do
         bin.install "cloudquery"
@@ -40,8 +40,8 @@ class Cloudquery < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/cloudquery/cloudquery/releases/download/cli-v6.52.0/cloudquery_linux_amd64.zip"
-      sha256 "e98ead8e08c4b4382c00d64a2c627d6c9a5ecb3f674f2aa04f4202d43d629c8e"
+      url "https://github.com/cloudquery/cloudquery/releases/download/cli-v6.52.1/cloudquery_linux_amd64.zip"
+      sha256 "d4cd9bee22820adee775d7a0dc78d8bf7a31d0bdc900f9cb2db1384f6e0c9161"
       define_method(:install) do
         bin.install "cloudquery"
         output = Utils.safe_popen_read("#{bin}/cloudquery", "completion", "bash")
@@ -53,8 +53,8 @@ class Cloudquery < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/cloudquery/cloudquery/releases/download/cli-v6.52.0/cloudquery_linux_arm64.zip"
-      sha256 "7e74af460fd9b372a9e94a72304bfa0edacf1317cb528510aec9cfd3db22705d"
+      url "https://github.com/cloudquery/cloudquery/releases/download/cli-v6.52.1/cloudquery_linux_arm64.zip"
+      sha256 "d623fd05ba1131dc47e9f18e481df7ff62b07ef052153cfa676ab591551a5c10"
       define_method(:install) do
         bin.install "cloudquery"
         output = Utils.safe_popen_read("#{bin}/cloudquery", "completion", "bash")
